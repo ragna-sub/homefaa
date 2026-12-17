@@ -1,0 +1,5 @@
+{
+  "name": "tamouhome",
+  "private": true,
+  "scripts": {"build": "rm -rf dist && mkdir -p dist && cp index.html styles.css script.js manus-routes.json dist/ && cp -r images dist/"}
+}
